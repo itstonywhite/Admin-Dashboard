@@ -13,7 +13,7 @@ const productsAllTableHeadRow = [
 const STATIC_DESCRIPTION =
   "A premium smartphone with a stunning high-resolution display, all-day battery life and a pro-grade camera system. Includes a one-year manufacturer warranty and free shipping on every order.";
 
-const STATIC_PRODUCT_IMG = "/images/product-img.png";
+const STATIC_PRODUCT_IMG = `${import.meta.env.BASE_URL}images/product-img.png`;
 
 const products = [
   {

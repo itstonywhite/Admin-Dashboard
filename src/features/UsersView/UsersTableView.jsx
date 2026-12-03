@@ -23,7 +23,7 @@ const EMPTY_USER = {
   email: "",
   phoneNumber: "",
   role: { label: "", value: "" },
-  profile: "/images/profile-avatar.jpg",
+  profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
 };
 
 function UsersTableView() {

@@ -15,7 +15,7 @@ const EMPTY_PRODUCT = {
   title: "",
   description: "",
   price: "",
-  img: "/images/product-img.png",
+  img: `${import.meta.env.BASE_URL}images/product-img.png`,
   isPublished: false,
   entity: "",
 };

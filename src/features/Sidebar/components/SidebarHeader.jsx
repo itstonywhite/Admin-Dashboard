@@ -2,10 +2,11 @@ import { Link } from "react-router";
 import { IoClose } from "react-icons/io5";
 
 function SidebarHeader({ onClose }) {
+  const imgSrc = `${import.meta.env.BASE_URL}images/logo.png`;
   return (
     <div className="flex items-center justify-between pb-6 border-b primary-border-color">
       <Link to="/" onClick={onClose} className="flex items-center gap-3">
-        <img src="/images/logo.png" alt="logo" className="size-6" />
+        <img src={imgSrc} alt="logo" className="size-6" />
         <span className="font-black text-zinc-900">Admin Panel</span>
       </Link>
 

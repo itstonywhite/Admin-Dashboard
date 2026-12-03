@@ -31,7 +31,7 @@ const users = [
     phoneNumber: "(212) 555-0100",
     email: "jcarter20@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -40,7 +40,7 @@ const users = [
     phoneNumber: "(310) 555-0101",
     email: "emitchell21@yahoo.com",
     role: userRoles[1],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -49,7 +49,7 @@ const users = [
     phoneNumber: "(415) 555-0102",
     email: "manderson22@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -58,7 +58,7 @@ const users = [
     phoneNumber: "(312) 555-0103",
     email: "sthompson23@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -67,7 +67,7 @@ const users = [
     phoneNumber: "(713) 555-0104",
     email: "dwalker24@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -76,7 +76,7 @@ const users = [
     phoneNumber: "(602) 555-0105",
     email: "jharris25@yahoo.com",
     role: userRoles[1],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -85,7 +85,7 @@ const users = [
     phoneNumber: "(206) 555-0106",
     email: "dmartin26@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -94,7 +94,7 @@ const users = [
     phoneNumber: "(305) 555-0107",
     email: "aclark27@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -103,7 +103,7 @@ const users = [
     phoneNumber: "(617) 555-0108",
     email: "mlewis28@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -112,7 +112,7 @@ const users = [
     phoneNumber: "(404) 555-0109",
     email: "arobinson29@yahoo.com",
     role: userRoles[1],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -121,7 +121,7 @@ const users = [
     phoneNumber: "(212) 555-0110",
     email: "cyoung30@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -130,7 +130,7 @@ const users = [
     phoneNumber: "(310) 555-0111",
     email: "mallen31@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -139,7 +139,7 @@ const users = [
     phoneNumber: "(415) 555-0112",
     email: "aking32@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -148,7 +148,7 @@ const users = [
     phoneNumber: "(312) 555-0113",
     email: "lwright33@yahoo.com",
     role: userRoles[1],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -157,7 +157,7 @@ const users = [
     phoneNumber: "(713) 555-0114",
     email: "jpatel34@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -166,7 +166,7 @@ const users = [
     phoneNumber: "(602) 555-0115",
     email: "otorres35@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -175,7 +175,7 @@ const users = [
     phoneNumber: "(206) 555-0116",
     email: "rnguyen36@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -184,7 +184,7 @@ const users = [
     phoneNumber: "(305) 555-0117",
     email: "hhill37@yahoo.com",
     role: userRoles[1],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -193,7 +193,7 @@ const users = [
     phoneNumber: "(617) 555-0118",
     email: "bflores38@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -202,7 +202,7 @@ const users = [
     phoneNumber: "(404) 555-0119",
     email: "sgreen39@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -211,7 +211,7 @@ const users = [
     phoneNumber: "(212) 555-0120",
     email: "tadams40@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -220,7 +220,7 @@ const users = [
     phoneNumber: "(310) 555-0121",
     email: "nnelson41@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -229,7 +229,7 @@ const users = [
     phoneNumber: "(415) 555-0122",
     email: "nbaker42@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -238,7 +238,7 @@ const users = [
     phoneNumber: "(312) 555-0123",
     email: "rhall43@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -247,7 +247,7 @@ const users = [
     phoneNumber: "(713) 555-0124",
     email: "krivera44@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -256,7 +256,7 @@ const users = [
     phoneNumber: "(602) 555-0125",
     email: "bcampbell45@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -265,7 +265,7 @@ const users = [
     phoneNumber: "(206) 555-0126",
     email: "jparker46@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -274,7 +274,7 @@ const users = [
     phoneNumber: "(305) 555-0127",
     email: "vevans47@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -283,7 +283,7 @@ const users = [
     phoneNumber: "(617) 555-0128",
     email: "akim48@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -292,7 +292,7 @@ const users = [
     phoneNumber: "(404) 555-0129",
     email: "kcollins49@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -301,7 +301,7 @@ const users = [
     phoneNumber: "(212) 555-0130",
     email: "jstewart50@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -310,7 +310,7 @@ const users = [
     phoneNumber: "(310) 555-0131",
     email: "msanchez51@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -319,7 +319,7 @@ const users = [
     phoneNumber: "(415) 555-0132",
     email: "emorris52@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -328,7 +328,7 @@ const users = [
     phoneNumber: "(312) 555-0133",
     email: "grogers53@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -337,7 +337,7 @@ const users = [
     phoneNumber: "(713) 555-0134",
     email: "lreed54@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -346,7 +346,7 @@ const users = [
     phoneNumber: "(602) 555-0135",
     email: "ccook55@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -355,7 +355,7 @@ const users = [
     phoneNumber: "(206) 555-0136",
     email: "dgarcia56@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -364,7 +364,7 @@ const users = [
     phoneNumber: "(305) 555-0137",
     email: "abell57@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -373,7 +373,7 @@ const users = [
     phoneNumber: "(617) 555-0138",
     email: "cmurphy58@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -382,7 +382,7 @@ const users = [
     phoneNumber: "(404) 555-0139",
     email: "sbailey59@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -391,7 +391,7 @@ const users = [
     phoneNumber: "(212) 555-0140",
     email: "jcooper60@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -400,7 +400,7 @@ const users = [
     phoneNumber: "(310) 555-0141",
     email: "arichardson61@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -409,7 +409,7 @@ const users = [
     phoneNumber: "(415) 555-0142",
     email: "ecox62@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -418,7 +418,7 @@ const users = [
     phoneNumber: "(312) 555-0143",
     email: "thoward63@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -427,7 +427,7 @@ const users = [
     phoneNumber: "(713) 555-0144",
     email: "bward64@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -436,7 +436,7 @@ const users = [
     phoneNumber: "(602) 555-0145",
     email: "mpeterson65@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -445,7 +445,7 @@ const users = [
     phoneNumber: "(206) 555-0146",
     email: "agray66@aol.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -454,7 +454,7 @@ const users = [
     phoneNumber: "(305) 555-0147",
     email: "jmartinez67@me.com",
     role: userRoles[2],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -463,7 +463,7 @@ const users = [
     phoneNumber: "(617) 555-0148",
     email: "swatson68@gmail.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
   {
     id: crypto.randomUUID(),
@@ -472,7 +472,7 @@ const users = [
     phoneNumber: "(404) 555-0149",
     email: "pbrooks69@yahoo.com",
     role: userRoles[0],
-    profile: "/images/profile-avatar.jpg",
+    profile: `${import.meta.env.BASE_URL}images/profile-avatar.jpg`,
   },
 ];
 

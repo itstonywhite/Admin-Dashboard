@@ -3,6 +3,10 @@
 A modern, fully responsive **admin dashboard** built with React, Tailwind CSS and Vite.
 Manage products, users, support tickets and comments from one clean interface — in light or dark theme.
 
+🌐 Demo: [Admin Dashboard](https://itstonywhite.github.io/Admin-Dashboard/)
+
+![Dashboard Demo](./demo/Dashboard.png)
+
 <div align="center">
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -61,6 +65,10 @@ Manage products, users, support tickets and comments from one clean interface �
 - 📱 **Fully responsive**: off-canvas sidebar on small screens, tables turn into cards on phones and tablets, tuned for large monitors
 - 🔔 Toast notifications with `react-hot-toast`
 - ♿ Accessible basics: labelled controls, `aria-*` attributes, modal closes with `Esc`
+
+### Dark Mode 🌗
+
+![Dashboard Dark Demo](./demo/Dashboard-dark.png)
 
 ---
 
